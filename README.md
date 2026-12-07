@@ -32,8 +32,9 @@ document.write(str);
       <li>🍀 Living in 6 languages.</li>
     </ul>
 </div> 
-    <img src="https://i.pinimg.com/originals/74/34/57/743457785e7543fd62c51e59dcf853d9.gif">
-    <!-- <img src="https://media.tenor.com/g3y2q5VQxvAAAAAM/cat-computer.gif"> -->
+    <img src="https://img.wattpad.com/6f037a4a6e1f7c051f044533ee1a345e53c4b4ad/68747470733a2f2f73332e616d617a6f6e6177732e636f6d2f776174747061642d6d656469612d736572766963652f53746f7279496d6167652f55615069386779693748393177413d3d2d3438343733383538352e313465663963373464366564363732643334383238393932383735362e676966">
+    <!-- <img src="https://media.tenor.com/g3y2q5VQxvAAAAAM/cat-computer.gif"> 
+    <img src="https://i.pinimg.com/originals/74/34/57/743457785e7543fd62c51e59dcf853d9.gif"> -->
 </div>
 
 <!-- ## my github stats
